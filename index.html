@@ -110,8 +110,8 @@ html.all *{transition:none!important}html.all .rv{opacity:1!important;transform:
 <div class="g2"><div class="card rv"><h4>Skill levels</h4><div class="cap">Self-assessed, updated as I grow</div><div id="bars"></div></div>
 <div class="card rv"><h4>Skill radar</h4><div class="cap">Where I am strong and where I am growing</div><svg id="radar" viewBox="0 0 360 330" width="100%"></svg></div></div>
 <div class="g3" style="margin-top:20px">
-<div class="card rv"><h4>Strong now</h4><div class="chips"><span class="chip">Data cleaning</span><span class="chip">Change logs</span><span class="chip">Pivot Tables</span><span class="chip">Slicers</span><span class="chip">XLOOKUP</span><span class="chip">Data validation</span></div></div>
-<div class="card rv"><h4>Learning now</h4><div class="chips"><span class="chip l">Power Query</span><span class="chip l">SQL (50%)</span><span class="chip l">Power BI (40%)</span><span class="chip l">Python (pandas)</span></div></div>
+<div class="card rv"><h4>Strong now</h4><div class="chips"><span class="chip">Data cleaning</span><span class="chip">Change logs</span><span class="chip">XLOOKUP</span><span class="chip">Data validation</span></div></div>
+<div class="card rv"><h4>Learning now</h4><div class="chips"><span class="chip l">Pivot Tables</span><span class="chip l">Slicers</span><span class="chip l">Power Query</span><span class="chip l">SQL (50%)</span><span class="chip l">Power BI (40%)</span><span class="chip l">Python (pandas)</span></div></div>
 <div class="card rv"><h4>Working habits</h4><div class="chips"><span class="chip">Attention to detail</span><span class="chip">Documentation</span><span class="chip">Double-checking results</span><span class="chip">Learning from mistakes</span></div></div></div>
 </div></section>
 
@@ -129,7 +129,7 @@ html.all *{transition:none!important}html.all .rv{opacity:1!important;transform:
 <section id="edu"><div class="wrap">
 <div class="eyebrow rv">Education and experience</div><h2 class="rv">Background</h2><p class="sub rv">&nbsp;</p>
 <div class="tl rv">
-<div class="it now"><div class="d">Nov 2026 - Present</div><h4>Self-directed data analysis training</h4><p>Daily practice in Excel, data cleaning, Power Query, SQL, Power BI and Python. Building portfolio projects.</p></div>
+<div class="it now"><div class="d">Nov 2026 - Present</div><h4>Self-directed data analysis training</h4><p>Daily practice in Excel and data cleaning. Learning Pivot Tables, Power Query, SQL, Power BI and Python. Building portfolio projects.</p></div>
 <div class="it"><div class="d">2020 - 2024</div><h4>BSc, Management Information Systems</h4><p>Overall grade: Very Good.</p></div>
 <div class="it"><div class="d">2024</div><h4>Graduation project: grade Excellent</h4><p>Project where I used SQL.</p></div>
 <div class="it"><div class="d">Completed</div><h4>Military service</h4><p>Completed.</p></div></div>
@@ -159,7 +159,7 @@ document.querySelectorAll(".rv").forEach(e=>io.observe(e));
 setTimeout(()=>{document.documentElement.classList.add('all');document.querySelectorAll('.rv').forEach(e=>{e.classList.add('in');e.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');e.querySelectorAll('[data-n]').forEach(c=>{c.done=1;c.textContent=c.dataset.n})});const p=document.querySelector('#radar .rp');if(p){p.style.transform='scale(1)';p.style.opacity=1}document.querySelectorAll('#donut circle').forEach(c=>c.setAttribute('stroke-dasharray',c.dataset.l+' '+c.dataset.c));document.querySelectorAll('#flow .fg').forEach(g=>g.style.opacity=1)},2500);
 function count(c){if(c.done)return;c.done=1;const t=+c.dataset.n,s=performance.now();(function f(n){const p=Math.max(0,Math.min((n-s)/1400,1));c.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}
 function bars(el,data,warm){el.innerHTML=data.map(d=>`<div class="bar"><div class="row"><span>${d[0]}</span><span>${d[2]||d[1]+"%"}</span></div><div class="track"><div class="fill ${warm?"warm":""}" data-w="${d[1]}"></div></div></div>`).join("")}
-const sk=[["Data cleaning",75],["Excel",65],["Documentation / Change log",70],["SQL",50],["Power BI",40],["Power Query",30],["Python",25]];
+const sk=[["Data cleaning",75],["Excel",65],["Documentation / Change log",70],["SQL",50],["Power BI",40],["Python",25]];
 bars($("#bars"),sk);
 const iss=[["Day/month swapped dates",147],["Duplicate orders",20],["Quantities changed by mistake",20],["Blank rows",11],["Missing Customer IDs",10],["Wrong SKUs",9],["Impossible quantities",7],["Test rows",4]];
 bars($("#issues"),iss.map(d=>[d[0],d[1]/147*100,d[1]]),true);

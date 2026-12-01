@@ -36,3 +36,6 @@ Excel (XLOOKUP, Pivot Tables). Next: Power Query, SQL, Power BI.
 See the portfolio page (GitHub Pages) for the dashboard and my profile.
 
 Contact: samaannady67@gmail.com
+## Certificates
+- Credit certificate: Introductory Program on Credit in Banks, Egyptian Banking Institute (EBI), December 2026. File: certificates/
+- شهادة الائتمان: البرنامج التعريفي عن الائتمان في البنوك، المعهد المصرفي المصري (EBI)، ديسمبر 2026. الملف في فولدر certificates/

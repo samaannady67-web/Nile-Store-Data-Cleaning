@@ -30,7 +30,7 @@ An Excel data cleaning project. I cleaned a messy practice sales file and logged
 After any change to a whole column, compare it with the original. This is how I found the 147 swapped dates.
 
 ## Tools
-Excel (XLOOKUP, Pivot Tables). Next: Power Query, SQL, Power BI.
+Excel (XLOOKUP, Data Validation) and a Change_Log. Learning next: Pivot Tables, Power Query, SQL, Power BI.
 
 ## Live page
 See the portfolio page (GitHub Pages) for the dashboard and my profile.
